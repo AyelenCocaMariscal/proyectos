@@ -1,0 +1,17 @@
+{
+  "name": "cypress-test-store",
+  "version": "1.0.0",
+  "description": "test-de-practica",
+  "license": "ISC",
+  "author": "skady",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test2": "cypress open",
+    "testrun": "cypress run --spec cypress/e2e/smoketest/smoketestbank.cy.js --browser edge"
+  },
+  "devDependencies": {
+    "cypress": "^15.9.0"
+  }
+}
